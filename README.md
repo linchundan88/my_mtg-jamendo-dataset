@@ -355,7 +355,9 @@ repository:
   for each of the 13 ablation variants (`full`, `no_residual`, `no_se`,
   `no_gru`, `no_attention_pooling`, `freq_pooling_mean`, `no_random_crop`,
   `no_specaug`, `no_mixup`, `no_augmentation`, `no_multicrop_tta`, `loss_bce`,
-  and `loss_focal`).
+  and `loss_focal`). Each variant directory also stores its test-set prediction
+  matrix and evaluation outputs (`prd.npy`, `song_list.npy`,
+  `metrics_all_0.json`, `roc_auc_all_0.npy`, and `pr_auc_all_0.npy`).
 
 The main model directory `trained_models/my_method_all_split0/` also stores the
 test-set prediction matrix and evaluation outputs (`prd.npy`, `song_list.npy`,
