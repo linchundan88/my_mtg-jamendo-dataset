@@ -1,0 +1,1327 @@
+{
+  "config": {
+    "n_samples": 11565,
+    "n_labels": 183,
+    "n_bootstrap": 2000,
+    "seed": 42,
+    "alpha": 0.05,
+    "threshold": 0.5
+  },
+  "macro": {
+    "roc_auc": {
+      "baseline": 0.7691038192504303,
+      "baseline_ci95_low": 0.7645781602542884,
+      "baseline_ci95_high": 0.7737940029702404,
+      "new": 0.8219789663287184,
+      "new_ci95_low": 0.8183858548675751,
+      "new_ci95_high": 0.8259783597204798,
+      "diff_new_minus_baseline": 0.05287514707828811,
+      "diff_ci95_low": 0.0489203323426573,
+      "diff_ci95_high": 0.056857000831280084,
+      "bootstrap_se": 0.0020115557415616705,
+      "bootstrap_z": 26.285698171723798,
+      "p_value_paired_bootstrap": 0.0004997501249375312,
+      "p_value_normal_approx": 2.794662900203331e-152,
+      "n_valid_bootstrap": 2000,
+      "significant_at_alpha": true
+    },
+    "pr_auc": {
+      "baseline": 0.09638383197819164,
+      "baseline_ci95_low": 0.09613053159362155,
+      "baseline_ci95_high": 0.10142781213107825,
+      "new": 0.13780076739673427,
+      "new_ci95_low": 0.1376428783524034,
+      "new_ci95_high": 0.1441470257216915,
+      "diff_new_minus_baseline": 0.04141693541854263,
+      "diff_ci95_low": 0.03913779851349888,
+      "diff_ci95_high": 0.044992880566155004,
+      "bootstrap_se": 0.001475371896651584,
+      "bootstrap_z": 28.072200312707622,
+      "p_value_paired_bootstrap": 0.0004997501249375312,
+      "p_value_normal_approx": 2.1407790527291748e-173,
+      "n_valid_bootstrap": 2000,
+      "significant_at_alpha": true
+    },
+    "f1": {
+      "baseline": 0.020810125652767648,
+      "baseline_ci95_low": 0.019898977378749703,
+      "baseline_ci95_high": 0.021656780679712752,
+      "new": 0.1276807172604788,
+      "new_ci95_low": 0.12393374633580916,
+      "new_ci95_high": 0.13088710982545884,
+      "diff_new_minus_baseline": 0.10687059160771116,
+      "diff_ci95_low": 0.10307286068971416,
+      "diff_ci95_high": 0.11011361041649556,
+      "bootstrap_se": 0.0017538119693799583,
+      "bootstrap_z": 60.936174158677986,
+      "p_value_paired_bootstrap": 0.0004997501249375312,
+      "p_value_normal_approx": 0.0,
+      "n_valid_bootstrap": 2000,
+      "significant_at_alpha": true
+    }
+  },
+  "category": {
+    "genre": {
+      "n_labels": 87,
+      "roc_auc": {
+        "baseline": 0.8150914998692637,
+        "baseline_ci95_low": 0.8100851110766417,
+        "baseline_ci95_high": 0.8202314245836445,
+        "new": 0.8662923180001575,
+        "new_ci95_low": 0.862366402433592,
+        "new_ci95_high": 0.8703896504497507,
+        "diff_new_minus_baseline": 0.05120081813089383,
+        "diff_ci95_low": 0.046888533332040835,
+        "diff_ci95_high": 0.05575277187868683,
+        "bootstrap_se": 0.0022890417942886166,
+        "bootstrap_z": 22.367795231456626,
+        "p_value_paired_bootstrap": 0.0004997501249375312,
+        "p_value_normal_approx": 8.104432728787203e-111,
+        "n_valid_bootstrap": 2000,
+        "significant_at_alpha": true
+      },
+      "pr_auc": {
+        "baseline": 0.1269409254951307,
+        "baseline_ci95_low": 0.12659496347059127,
+        "baseline_ci95_high": 0.1325752003197255,
+        "new": 0.17698936279640085,
+        "new_ci95_low": 0.17648459273038666,
+        "new_ci95_high": 0.1847424910573463,
+        "diff_new_minus_baseline": 0.05004843730127015,
+        "diff_ci95_low": 0.04712781740563585,
+        "diff_ci95_high": 0.05505401995856867,
+        "bootstrap_se": 0.002035144629140038,
+        "bootstrap_z": 24.59207890419975,
+        "p_value_paired_bootstrap": 0.0004997501249375312,
+        "p_value_normal_approx": 1.5353869977046815e-133,
+        "n_valid_bootstrap": 2000,
+        "significant_at_alpha": true
+      },
+      "f1": {
+        "baseline": 0.0363001025257141,
+        "baseline_ci95_low": 0.034756362728571154,
+        "baseline_ci95_high": 0.03780590232599516,
+        "new": 0.1706430871195897,
+        "new_ci95_low": 0.16573397847020935,
+        "new_ci95_high": 0.1750790104401116,
+        "diff_new_minus_baseline": 0.13434298459387561,
+        "diff_ci95_low": 0.12929444363315312,
+        "diff_ci95_high": 0.1390429004125602,
+        "bootstrap_se": 0.00243836143276182,
+        "bootstrap_z": 55.09559935981742,
+        "p_value_paired_bootstrap": 0.0004997501249375312,
+        "p_value_normal_approx": 0.0,
+        "n_valid_bootstrap": 2000,
+        "significant_at_alpha": true
+      }
+    },
+    "instrument": {
+      "n_labels": 40,
+      "roc_auc": {
+        "baseline": 0.7021020152507547,
+        "baseline_ci95_low": 0.6897001594916383,
+        "baseline_ci95_high": 0.7143947835233191,
+        "new": 0.7639090253554937,
+        "new_ci95_low": 0.7538135636868908,
+        "new_ci95_high": 0.7739179974668423,
+        "diff_new_minus_baseline": 0.06180701010473899,
+        "diff_ci95_low": 0.05178883813198919,
+        "diff_ci95_high": 0.07249620594367975,
+        "bootstrap_se": 0.00540387495740556,
+        "bootstrap_z": 11.437535211660967,
+        "p_value_paired_bootstrap": 0.0004997501249375312,
+        "p_value_normal_approx": 2.714890643707141e-30,
+        "n_valid_bootstrap": 2000,
+        "significant_at_alpha": true
+      },
+      "pr_auc": {
+        "baseline": 0.0804169239704012,
+        "baseline_ci95_low": 0.07772515781044455,
+        "baseline_ci95_high": 0.08685213840313977,
+        "new": 0.10995334427068096,
+        "new_ci95_low": 0.10614819062972611,
+        "new_ci95_high": 0.11800525490248,
+        "diff_new_minus_baseline": 0.029536420300279753,
+        "diff_ci95_low": 0.02516681791601569,
+        "diff_ci95_high": 0.034769246617816205,
+        "bootstrap_se": 0.0023960109049728463,
+        "bootstrap_z": 12.327331331830681,
+        "p_value_paired_bootstrap": 0.0004997501249375312,
+        "p_value_normal_approx": 6.454925730881794e-35,
+        "n_valid_bootstrap": 2000,
+        "significant_at_alpha": true
+      },
+      "f1": {
+        "baseline": 0.011137961335676625,
+        "baseline_ci95_low": 0.01050731085240841,
+        "baseline_ci95_high": 0.011759719066321849,
+        "new": 0.10399449388656098,
+        "new_ci95_low": 0.09763872776413336,
+        "new_ci95_high": 0.11077197632665048,
+        "diff_new_minus_baseline": 0.09285653255088436,
+        "diff_ci95_low": 0.08646621314052028,
+        "diff_ci95_high": 0.09955396678298711,
+        "bootstrap_se": 0.0033043058221375464,
+        "bootstrap_z": 28.101676282135326,
+        "p_value_paired_bootstrap": 0.0004997501249375312,
+        "p_value_normal_approx": 9.344784252243365e-174,
+        "n_valid_bootstrap": 2000,
+        "significant_at_alpha": true
+      }
+    },
+    "mood/theme": {
+      "n_labels": 56,
+      "roc_auc": {
+        "baseline": 0.7455171040030814,
+        "baseline_ci95_low": 0.7379405226238545,
+        "baseline_ci95_high": 0.7533994814123446,
+        "new": 0.7946135385343213,
+        "new_ci95_low": 0.7870137735855536,
+        "new_ci95_high": 0.8020549695375827,
+        "diff_new_minus_baseline": 0.04909643453123991,
+        "diff_ci95_low": 0.042120245492774835,
+        "diff_ci95_high": 0.05646014589653315,
+        "bootstrap_se": 0.0035737149426318597,
+        "bootstrap_z": 13.738206689502459,
+        "p_value_paired_bootstrap": 0.0004997501249375312,
+        "p_value_normal_approx": 5.994218584838213e-43,
+        "n_valid_bootstrap": 2000,
+        "significant_at_alpha": true
+      },
+      "pr_auc": {
+        "baseline": 0.06031613884136874,
+        "baseline_ci95_low": 0.05786910050885928,
+        "baseline_ci95_high": 0.0680181384479898,
+        "new": 0.0968095017765762,
+        "new_ci95_low": 0.09428034207966801,
+        "new_ci95_high": 0.1059690782956573,
+        "diff_new_minus_baseline": 0.03649336293520746,
+        "diff_ci95_low": 0.03193346470761834,
+        "diff_ci95_high": 0.04277975792197957,
+        "bootstrap_se": 0.0027856747761055354,
+        "bootstrap_z": 13.100367368162905,
+        "p_value_paired_bootstrap": 0.0004997501249375312,
+        "p_value_normal_approx": 3.2766780117541125e-39,
+        "n_valid_bootstrap": 2000,
+        "significant_at_alpha": true
+      },
+      "f1": {
+        "baseline": 0.0036540289516479993,
+        "baseline_ci95_low": 0.0023566321158016634,
+        "baseline_ci95_high": 0.005017140788757908,
+        "new": 0.07785433792501568,
+        "new_ci95_low": 0.07152758957132131,
+        "new_ci95_high": 0.08418325497124378,
+        "diff_new_minus_baseline": 0.07420030897336768,
+        "diff_ci95_low": 0.06779332151782001,
+        "diff_ci95_high": 0.08073065881700521,
+        "bootstrap_se": 0.0031780419072160657,
+        "bootstrap_z": 23.34780696405808,
+        "p_value_paired_bootstrap": 0.0004997501249375312,
+        "p_value_normal_approx": 1.4506991482285451e-120,
+        "n_valid_bootstrap": 2000,
+        "significant_at_alpha": true
+      }
+    }
+  },
+  "per_label_f1": [
+    {
+      "tag": "genre---60s",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---70s",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---80s",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---90s",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---acidjazz",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---alternative",
+      "baseline_f1": 0.0,
+      "new_f1": 0.24989758295780418,
+      "diff": 0.24989758295780418
+    },
+    {
+      "tag": "genre---alternativerock",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---ambient",
+      "baseline_f1": 0.033844526705446853,
+      "new_f1": 0.5392047565960609,
+      "diff": 0.5053602298906141
+    },
+    {
+      "tag": "genre---atmospheric",
+      "baseline_f1": 0.0,
+      "new_f1": 0.008130081300813009,
+      "diff": 0.008130081300813009
+    },
+    {
+      "tag": "genre---blues",
+      "baseline_f1": 0.0,
+      "new_f1": 0.20266666666666666,
+      "diff": 0.20266666666666666
+    },
+    {
+      "tag": "genre---bluesrock",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---bossanova",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---breakbeat",
+      "baseline_f1": 0.0,
+      "new_f1": 0.09090909090909091,
+      "diff": 0.09090909090909091
+    },
+    {
+      "tag": "genre---celtic",
+      "baseline_f1": 0.0,
+      "new_f1": 0.028985507246376812,
+      "diff": 0.028985507246376812
+    },
+    {
+      "tag": "genre---chanson",
+      "baseline_f1": 0.0,
+      "new_f1": 0.04081632653061224,
+      "diff": 0.04081632653061224
+    },
+    {
+      "tag": "genre---chillout",
+      "baseline_f1": 0.007104795737122558,
+      "new_f1": 0.272984441301273,
+      "diff": 0.2658796455641504
+    },
+    {
+      "tag": "genre---choir",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---classical",
+      "baseline_f1": 0.6022927689594356,
+      "new_f1": 0.5669025952140209,
+      "diff": -0.035390173745414755
+    },
+    {
+      "tag": "genre---classicrock",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---club",
+      "baseline_f1": 0.0,
+      "new_f1": 0.018691588785046728,
+      "diff": 0.018691588785046728
+    },
+    {
+      "tag": "genre---contemporary",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---country",
+      "baseline_f1": 0.0,
+      "new_f1": 0.05847953216374269,
+      "diff": 0.05847953216374269
+    },
+    {
+      "tag": "genre---dance",
+      "baseline_f1": 0.08771929824561403,
+      "new_f1": 0.39298990971853426,
+      "diff": 0.30527061147292023
+    },
+    {
+      "tag": "genre---darkambient",
+      "baseline_f1": 0.0,
+      "new_f1": 0.10218978102189781,
+      "diff": 0.10218978102189781
+    },
+    {
+      "tag": "genre---darkwave",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---deephouse",
+      "baseline_f1": 0.0,
+      "new_f1": 0.20833333333333334,
+      "diff": 0.20833333333333334
+    },
+    {
+      "tag": "genre---disco",
+      "baseline_f1": 0.0,
+      "new_f1": 0.05,
+      "diff": 0.05
+    },
+    {
+      "tag": "genre---downtempo",
+      "baseline_f1": 0.0,
+      "new_f1": 0.019138755980861243,
+      "diff": 0.019138755980861243
+    },
+    {
+      "tag": "genre---drumnbass",
+      "baseline_f1": 0.0,
+      "new_f1": 0.2653061224489796,
+      "diff": 0.2653061224489796
+    },
+    {
+      "tag": "genre---dub",
+      "baseline_f1": 0.0,
+      "new_f1": 0.14457831325301204,
+      "diff": 0.14457831325301204
+    },
+    {
+      "tag": "genre---dubstep",
+      "baseline_f1": 0.0,
+      "new_f1": 0.1652892561983471,
+      "diff": 0.1652892561983471
+    },
+    {
+      "tag": "genre---easylistening",
+      "baseline_f1": 0.0,
+      "new_f1": 0.292544109277177,
+      "diff": 0.292544109277177
+    },
+    {
+      "tag": "genre---edm",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---electronic",
+      "baseline_f1": 0.3651991614255765,
+      "new_f1": 0.6467375111729069,
+      "diff": 0.2815383497473304
+    },
+    {
+      "tag": "genre---electronica",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---electropop",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0213903743315508,
+      "diff": 0.0213903743315508
+    },
+    {
+      "tag": "genre---ethno",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---eurodance",
+      "baseline_f1": 0.0,
+      "new_f1": 0.09302325581395349,
+      "diff": 0.09302325581395349
+    },
+    {
+      "tag": "genre---experimental",
+      "baseline_f1": 0.0,
+      "new_f1": 0.5295922840859272,
+      "diff": 0.5295922840859272
+    },
+    {
+      "tag": "genre---folk",
+      "baseline_f1": 0.23748544819557627,
+      "new_f1": 0.551219512195122,
+      "diff": 0.31373406399954573
+    },
+    {
+      "tag": "genre---funk",
+      "baseline_f1": 0.0,
+      "new_f1": 0.21414913957934992,
+      "diff": 0.21414913957934992
+    },
+    {
+      "tag": "genre---fusion",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---groove",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---grunge",
+      "baseline_f1": 0.0,
+      "new_f1": 0.06593406593406594,
+      "diff": 0.06593406593406594
+    },
+    {
+      "tag": "genre---hard",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---hardrock",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0851063829787234,
+      "diff": 0.0851063829787234
+    },
+    {
+      "tag": "genre---hiphop",
+      "baseline_f1": 0.1501416430594901,
+      "new_f1": 0.6757925072046109,
+      "diff": 0.5256508641451209
+    },
+    {
+      "tag": "genre---house",
+      "baseline_f1": 0.058823529411764705,
+      "new_f1": 0.41863799283154124,
+      "diff": 0.3598144634197765
+    },
+    {
+      "tag": "genre---idm",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---improvisation",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---indie",
+      "baseline_f1": 0.0,
+      "new_f1": 0.3458725182863114,
+      "diff": 0.3458725182863114
+    },
+    {
+      "tag": "genre---industrial",
+      "baseline_f1": 0.0,
+      "new_f1": 0.07725321888412018,
+      "diff": 0.07725321888412018
+    },
+    {
+      "tag": "genre---instrumentalpop",
+      "baseline_f1": 0.0,
+      "new_f1": 0.17001545595054096,
+      "diff": 0.17001545595054096
+    },
+    {
+      "tag": "genre---instrumentalrock",
+      "baseline_f1": 0.0,
+      "new_f1": 0.1301775147928994,
+      "diff": 0.1301775147928994
+    },
+    {
+      "tag": "genre---jazz",
+      "baseline_f1": 0.04395604395604396,
+      "new_f1": 0.48372093023255813,
+      "diff": 0.43976488627651417
+    },
+    {
+      "tag": "genre---jazzfusion",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---latin",
+      "baseline_f1": 0.0,
+      "new_f1": 0.13793103448275862,
+      "diff": 0.13793103448275862
+    },
+    {
+      "tag": "genre---lounge",
+      "baseline_f1": 0.0,
+      "new_f1": 0.20969560315670802,
+      "diff": 0.20969560315670802
+    },
+    {
+      "tag": "genre---medieval",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---metal",
+      "baseline_f1": 0.1187214611872146,
+      "new_f1": 0.5797950219619327,
+      "diff": 0.46107356077471806
+    },
+    {
+      "tag": "genre---minimal",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---newage",
+      "baseline_f1": 0.0,
+      "new_f1": 0.18161180476730987,
+      "diff": 0.18161180476730987
+    },
+    {
+      "tag": "genre---newwave",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---orchestral",
+      "baseline_f1": 0.24768518518518517,
+      "new_f1": 0.4182344428364689,
+      "diff": 0.1705492576512837
+    },
+    {
+      "tag": "genre---pop",
+      "baseline_f1": 0.1875,
+      "new_f1": 0.4584577551378886,
+      "diff": 0.2709577551378886
+    },
+    {
+      "tag": "genre---popfolk",
+      "baseline_f1": 0.13930348258706468,
+      "new_f1": 0.4286792452830189,
+      "diff": 0.2893757626959542
+    },
+    {
+      "tag": "genre---poprock",
+      "baseline_f1": 0.0,
+      "new_f1": 0.27218934911242604,
+      "diff": 0.27218934911242604
+    },
+    {
+      "tag": "genre---postrock",
+      "baseline_f1": 0.0,
+      "new_f1": 0.08163265306122448,
+      "diff": 0.08163265306122448
+    },
+    {
+      "tag": "genre---progressive",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---psychedelic",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---punkrock",
+      "baseline_f1": 0.0,
+      "new_f1": 0.18546365914786966,
+      "diff": 0.18546365914786966
+    },
+    {
+      "tag": "genre---rap",
+      "baseline_f1": 0.0,
+      "new_f1": 0.5710382513661202,
+      "diff": 0.5710382513661202
+    },
+    {
+      "tag": "genre---reggae",
+      "baseline_f1": 0.09230769230769231,
+      "new_f1": 0.4230769230769231,
+      "diff": 0.33076923076923076
+    },
+    {
+      "tag": "genre---rnb",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---rock",
+      "baseline_f1": 0.547759932375317,
+      "new_f1": 0.5655172413793104,
+      "diff": 0.017757309003993416
+    },
+    {
+      "tag": "genre---rocknroll",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---singersongwriter",
+      "baseline_f1": 0.0,
+      "new_f1": 0.3559322033898305,
+      "diff": 0.3559322033898305
+    },
+    {
+      "tag": "genre---soul",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---soundtrack",
+      "baseline_f1": 0.2382639503985828,
+      "new_f1": 0.44517942781544567,
+      "diff": 0.20691547741686286
+    },
+    {
+      "tag": "genre---swing",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "genre---symphonic",
+      "baseline_f1": 0.0,
+      "new_f1": 0.14705882352941177,
+      "diff": 0.14705882352941177
+    },
+    {
+      "tag": "genre---synthpop",
+      "baseline_f1": 0.0,
+      "new_f1": 0.03636363636363636,
+      "diff": 0.03636363636363636
+    },
+    {
+      "tag": "genre---techno",
+      "baseline_f1": 0.0,
+      "new_f1": 0.38058035714285715,
+      "diff": 0.38058035714285715
+    },
+    {
+      "tag": "genre---trance",
+      "baseline_f1": 0.0,
+      "new_f1": 0.43733333333333335,
+      "diff": 0.43733333333333335
+    },
+    {
+      "tag": "genre---triphop",
+      "baseline_f1": 0.0,
+      "new_f1": 0.125,
+      "diff": 0.125
+    },
+    {
+      "tag": "genre---world",
+      "baseline_f1": 0.0,
+      "new_f1": 0.17851739788199697,
+      "diff": 0.17851739788199697
+    },
+    {
+      "tag": "genre---worldfusion",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---accordion",
+      "baseline_f1": 0.0,
+      "new_f1": 0.045454545454545456,
+      "diff": 0.045454545454545456
+    },
+    {
+      "tag": "instrument---acousticbassguitar",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---acousticguitar",
+      "baseline_f1": 0.0,
+      "new_f1": 0.26282051282051283,
+      "diff": 0.26282051282051283
+    },
+    {
+      "tag": "instrument---bass",
+      "baseline_f1": 0.0,
+      "new_f1": 0.37175372045520866,
+      "diff": 0.37175372045520866
+    },
+    {
+      "tag": "instrument---beat",
+      "baseline_f1": 0.0,
+      "new_f1": 0.17989417989417988,
+      "diff": 0.17989417989417988
+    },
+    {
+      "tag": "instrument---bell",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---bongo",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---brass",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---cello",
+      "baseline_f1": 0.0,
+      "new_f1": 0.07667731629392971,
+      "diff": 0.07667731629392971
+    },
+    {
+      "tag": "instrument---clarinet",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---classicalguitar",
+      "baseline_f1": 0.0,
+      "new_f1": 0.06,
+      "diff": 0.06
+    },
+    {
+      "tag": "instrument---computer",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---doublebass",
+      "baseline_f1": 0.0,
+      "new_f1": 0.01639344262295082,
+      "diff": 0.01639344262295082
+    },
+    {
+      "tag": "instrument---drummachine",
+      "baseline_f1": 0.0,
+      "new_f1": 0.045845272206303724,
+      "diff": 0.045845272206303724
+    },
+    {
+      "tag": "instrument---drums",
+      "baseline_f1": 0.0,
+      "new_f1": 0.36448342011510004,
+      "diff": 0.36448342011510004
+    },
+    {
+      "tag": "instrument---electricguitar",
+      "baseline_f1": 0.0,
+      "new_f1": 0.3207407407407407,
+      "diff": 0.3207407407407407
+    },
+    {
+      "tag": "instrument---electricpiano",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---flute",
+      "baseline_f1": 0.0,
+      "new_f1": 0.016666666666666666,
+      "diff": 0.016666666666666666
+    },
+    {
+      "tag": "instrument---guitar",
+      "baseline_f1": 0.0,
+      "new_f1": 0.2816816816816817,
+      "diff": 0.2816816816816817
+    },
+    {
+      "tag": "instrument---harmonica",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---harp",
+      "baseline_f1": 0.0,
+      "new_f1": 0.05063291139240506,
+      "diff": 0.05063291139240506
+    },
+    {
+      "tag": "instrument---horn",
+      "baseline_f1": 0.0,
+      "new_f1": 0.03278688524590164,
+      "diff": 0.03278688524590164
+    },
+    {
+      "tag": "instrument---keyboard",
+      "baseline_f1": 0.0,
+      "new_f1": 0.3487394957983193,
+      "diff": 0.3487394957983193
+    },
+    {
+      "tag": "instrument---oboe",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---orchestra",
+      "baseline_f1": 0.0,
+      "new_f1": 0.05517241379310345,
+      "diff": 0.05517241379310345
+    },
+    {
+      "tag": "instrument---organ",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---pad",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---percussion",
+      "baseline_f1": 0.0,
+      "new_f1": 0.552901023890785,
+      "diff": 0.552901023890785
+    },
+    {
+      "tag": "instrument---piano",
+      "baseline_f1": 0.44551845342706503,
+      "new_f1": 0.5707408397967371,
+      "diff": 0.12522238636967203
+    },
+    {
+      "tag": "instrument---pipeorgan",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---rhodes",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---sampler",
+      "baseline_f1": 0.0,
+      "new_f1": 0.016736401673640166,
+      "diff": 0.016736401673640166
+    },
+    {
+      "tag": "instrument---saxophone",
+      "baseline_f1": 0.0,
+      "new_f1": 0.036585365853658534,
+      "diff": 0.036585365853658534
+    },
+    {
+      "tag": "instrument---strings",
+      "baseline_f1": 0.0,
+      "new_f1": 0.03225806451612903,
+      "diff": 0.03225806451612903
+    },
+    {
+      "tag": "instrument---synthesizer",
+      "baseline_f1": 0.0,
+      "new_f1": 0.30948795180722893,
+      "diff": 0.30948795180722893
+    },
+    {
+      "tag": "instrument---trombone",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---trumpet",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---viola",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "instrument---violin",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0996309963099631,
+      "diff": 0.0996309963099631
+    },
+    {
+      "tag": "instrument---voice",
+      "baseline_f1": 0.0,
+      "new_f1": 0.011695906432748537,
+      "diff": 0.011695906432748537
+    },
+    {
+      "tag": "mood/theme---action",
+      "baseline_f1": 0.0,
+      "new_f1": 0.029197080291970802,
+      "diff": 0.029197080291970802
+    },
+    {
+      "tag": "mood/theme---adventure",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0821917808219178,
+      "diff": 0.0821917808219178
+    },
+    {
+      "tag": "mood/theme---advertising",
+      "baseline_f1": 0.0,
+      "new_f1": 0.22131147540983606,
+      "diff": 0.22131147540983606
+    },
+    {
+      "tag": "mood/theme---background",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---ballad",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---calm",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---children",
+      "baseline_f1": 0.0,
+      "new_f1": 0.2805755395683453,
+      "diff": 0.2805755395683453
+    },
+    {
+      "tag": "mood/theme---christmas",
+      "baseline_f1": 0.0,
+      "new_f1": 0.050505050505050504,
+      "diff": 0.050505050505050504
+    },
+    {
+      "tag": "mood/theme---commercial",
+      "baseline_f1": 0.0,
+      "new_f1": 0.010416666666666666,
+      "diff": 0.010416666666666666
+    },
+    {
+      "tag": "mood/theme---cool",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---corporate",
+      "baseline_f1": 0.0,
+      "new_f1": 0.37073170731707317,
+      "diff": 0.37073170731707317
+    },
+    {
+      "tag": "mood/theme---dark",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---deep",
+      "baseline_f1": 0.0,
+      "new_f1": 0.669683257918552,
+      "diff": 0.669683257918552
+    },
+    {
+      "tag": "mood/theme---documentary",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---drama",
+      "baseline_f1": 0.0,
+      "new_f1": 0.021052631578947368,
+      "diff": 0.021052631578947368
+    },
+    {
+      "tag": "mood/theme---dramatic",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---dream",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---emotional",
+      "baseline_f1": 0.0,
+      "new_f1": 0.004761904761904762,
+      "diff": 0.004761904761904762
+    },
+    {
+      "tag": "mood/theme---energetic",
+      "baseline_f1": 0.0,
+      "new_f1": 0.031496062992125984,
+      "diff": 0.031496062992125984
+    },
+    {
+      "tag": "mood/theme---epic",
+      "baseline_f1": 0.12345679012345678,
+      "new_f1": 0.34408602150537637,
+      "diff": 0.2206292313819196
+    },
+    {
+      "tag": "mood/theme---fast",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---film",
+      "baseline_f1": 0.0,
+      "new_f1": 0.20798319327731093,
+      "diff": 0.20798319327731093
+    },
+    {
+      "tag": "mood/theme---fun",
+      "baseline_f1": 0.0,
+      "new_f1": 0.13740458015267176,
+      "diff": 0.13740458015267176
+    },
+    {
+      "tag": "mood/theme---funny",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---game",
+      "baseline_f1": 0.0,
+      "new_f1": 0.04395604395604396,
+      "diff": 0.04395604395604396
+    },
+    {
+      "tag": "mood/theme---groovy",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---happy",
+      "baseline_f1": 0.06818181818181818,
+      "new_f1": 0.26613965744400525,
+      "diff": 0.19795783926218707
+    },
+    {
+      "tag": "mood/theme---heavy",
+      "baseline_f1": 0.0,
+      "new_f1": 0.03773584905660377,
+      "diff": 0.03773584905660377
+    },
+    {
+      "tag": "mood/theme---holiday",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---hopeful",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---inspiring",
+      "baseline_f1": 0.0,
+      "new_f1": 0.1509433962264151,
+      "diff": 0.1509433962264151
+    },
+    {
+      "tag": "mood/theme---love",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---meditative",
+      "baseline_f1": 0.0,
+      "new_f1": 0.059574468085106386,
+      "diff": 0.059574468085106386
+    },
+    {
+      "tag": "mood/theme---melancholic",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---melodic",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---motivational",
+      "baseline_f1": 0.0,
+      "new_f1": 0.27419354838709675,
+      "diff": 0.27419354838709675
+    },
+    {
+      "tag": "mood/theme---movie",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---nature",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---party",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---positive",
+      "baseline_f1": 0.0,
+      "new_f1": 0.15849056603773584,
+      "diff": 0.15849056603773584
+    },
+    {
+      "tag": "mood/theme---powerful",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---relaxing",
+      "baseline_f1": 0.0,
+      "new_f1": 0.03211009174311927,
+      "diff": 0.03211009174311927
+    },
+    {
+      "tag": "mood/theme---retro",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---romantic",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---sad",
+      "baseline_f1": 0.0,
+      "new_f1": 0.025210084033613446,
+      "diff": 0.025210084033613446
+    },
+    {
+      "tag": "mood/theme---sexy",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---slow",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---soft",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---soundscape",
+      "baseline_f1": 0.0,
+      "new_f1": 0.039473684210526314,
+      "diff": 0.039473684210526314
+    },
+    {
+      "tag": "mood/theme---space",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---sport",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---summer",
+      "baseline_f1": 0.012987012987012988,
+      "new_f1": 0.6133333333333333,
+      "diff": 0.6003463203463203
+    },
+    {
+      "tag": "mood/theme---trailer",
+      "baseline_f1": 0.0,
+      "new_f1": 0.10526315789473684,
+      "diff": 0.10526315789473684
+    },
+    {
+      "tag": "mood/theme---travel",
+      "baseline_f1": 0.0,
+      "new_f1": 0.0,
+      "diff": 0.0
+    },
+    {
+      "tag": "mood/theme---upbeat",
+      "baseline_f1": 0.0,
+      "new_f1": 0.03007518796992481,
+      "diff": 0.03007518796992481
+    },
+    {
+      "tag": "mood/theme---uplifting",
+      "baseline_f1": 0.0,
+      "new_f1": 0.061946902654867256,
+      "diff": 0.061946902654867256
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+method	top50_pr_auc	ci95_low	ci95_high	bootstrap_std	n_boot
+baseline	0.226396	0.223552	0.232569	0.002261	1000
+new	0.294244	0.290243	0.300969	0.002789	1000
+diff_new_minus_baseline	0.067847				1000

@@ -1,0 +1,4 @@
+method	roc_auc	ci95_low	ci95_high	bootstrap_std	n_boot
+baseline	0.769104	0.764813	0.773793	0.002319	1000
+new	0.821979	0.818335	0.825985	0.001952	1000
+diff_new_minus_baseline	0.052875				1000

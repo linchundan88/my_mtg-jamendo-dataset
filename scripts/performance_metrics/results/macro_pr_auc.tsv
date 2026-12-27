@@ -1,0 +1,4 @@
+method	pr_auc	ci95_low	ci95_high	bootstrap_std	n_boot
+baseline	0.096384	0.096215	0.101458	0.001352	1000
+new	0.137801	0.137669	0.144268	0.001669	1000
+diff_new_minus_baseline	0.041417				1000
