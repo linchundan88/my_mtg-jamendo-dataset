@@ -1,0 +1,221 @@
+{
+  "full": {
+    "roc_auc": 0.8187191650926807,
+    "pr_auc": 0.13427931688564268,
+    "f1": 0.12249321091708276,
+    "loss": 0.32266514637333155,
+    "num_samples": 11565,
+    "num_classes": 183,
+    "elapsed_seconds": 9555.240959405899,
+    "status": "ok",
+    "flags": [],
+    "description": "Full improved model (all components enabled)",
+    "train_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/full/logs/train.log",
+    "test_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/full/logs/test.log"
+  },
+  "no_residual": {
+    "roc_auc": 0.8130560308905432,
+    "pr_auc": 0.12877867124748815,
+    "f1": 0.1165707555664,
+    "loss": 0.3261763688964448,
+    "num_samples": 11565,
+    "num_classes": 183,
+    "elapsed_seconds": 12835.938816547394,
+    "status": "ok",
+    "flags": [
+      "--no-use_residual"
+    ],
+    "description": "Without residual skip connections",
+    "train_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_residual/logs/train.log",
+    "test_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_residual/logs/test.log"
+  },
+  "no_gru": {
+    "roc_auc": 0.818463035276703,
+    "pr_auc": 0.13378078720341754,
+    "f1": 0.11932227813728029,
+    "loss": 0.35919633429904957,
+    "num_samples": 11565,
+    "num_classes": 183,
+    "elapsed_seconds": 9777.0725710392,
+    "status": "ok",
+    "flags": [
+      "--no-use_gru"
+    ],
+    "description": "Without BiGRU temporal modeling",
+    "train_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_gru/logs/train.log",
+    "test_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_gru/logs/test.log"
+  },
+  "no_se": {
+    "roc_auc": 0.8199021990378147,
+    "pr_auc": 0.14030299744404787,
+    "f1": 0.13302100858393362,
+    "loss": 0.29808800630223115,
+    "num_samples": 11565,
+    "num_classes": 183,
+    "elapsed_seconds": 13508.320475101471,
+    "status": "ok",
+    "flags": [
+      "--no-use_se"
+    ],
+    "description": "Without squeeze-and-excitation attention",
+    "train_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_se/logs/train.log",
+    "test_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_se/logs/test.log"
+  },
+  "freq_pooling_mean": {
+    "roc_auc": 0.8183539972989399,
+    "pr_auc": 0.1366052205276349,
+    "f1": 0.1238135805470793,
+    "loss": 0.3218373675368021,
+    "num_samples": 11565,
+    "num_classes": 183,
+    "elapsed_seconds": 9553.959545373917,
+    "status": "ok",
+    "flags": [
+      "--freq_pooling",
+      "mean"
+    ],
+    "description": "Frequency pooling: mean only instead of mean+max",
+    "train_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/freq_pooling_mean/logs/train.log",
+    "test_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/freq_pooling_mean/logs/test.log"
+  },
+  "no_attention_pooling": {
+    "roc_auc": 0.8199142846002238,
+    "pr_auc": 0.13857390153997412,
+    "f1": 0.13458264430007444,
+    "loss": 0.31391177758014,
+    "num_samples": 11565,
+    "num_classes": 183,
+    "elapsed_seconds": 10556.248877763748,
+    "status": "ok",
+    "flags": [
+      "--pooling",
+      "mean_max"
+    ],
+    "description": "Attention pooling replaced by mean+max pooling",
+    "train_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_attention_pooling/logs/train.log",
+    "test_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_attention_pooling/logs/test.log"
+  },
+  "no_specaug": {
+    "roc_auc": 0.8145778089703027,
+    "pr_auc": 0.1328879480439504,
+    "f1": 0.12214443170738487,
+    "loss": 0.3149330819859115,
+    "num_samples": 11565,
+    "num_classes": 183,
+    "elapsed_seconds": 8160.352085113525,
+    "status": "ok",
+    "flags": [
+      "--no-specaug"
+    ],
+    "description": "Without SpecAugment",
+    "train_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_specaug/logs/train.log",
+    "test_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_specaug/logs/test.log"
+  },
+  "no_random_crop": {
+    "roc_auc": 0.8143029186340472,
+    "pr_auc": 0.13091176717787087,
+    "f1": 0.12001272157531928,
+    "loss": 0.31361336849285215,
+    "num_samples": 11565,
+    "num_classes": 183,
+    "elapsed_seconds": 8032.97518157959,
+    "status": "ok",
+    "flags": [
+      "--train_crop_mode",
+      "center"
+    ],
+    "description": "Training uses center crop instead of random crop",
+    "train_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_random_crop/logs/train.log",
+    "test_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_random_crop/logs/test.log"
+  },
+  "no_augmentation": {
+    "roc_auc": 0.8022496551935112,
+    "pr_auc": 0.11941220097007074,
+    "f1": 0.10415037522902376,
+    "loss": 0.3387201571098613,
+    "num_samples": 11565,
+    "num_classes": 183,
+    "elapsed_seconds": 5353.970504999161,
+    "status": "ok",
+    "flags": [
+      "--no-augment",
+      "--no-specaug",
+      "--mixup_alpha",
+      "0",
+      "--train_crop_mode",
+      "center"
+    ],
+    "description": "Without augmentation (center crop, no SpecAugMixup)",
+    "train_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_augmentation/logs/train.log",
+    "test_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_augmentation/logs/test.log"
+  },
+  "no_mixup": {
+    "roc_auc": 0.8166302187273078,
+    "pr_auc": 0.1339389315597418,
+    "f1": 0.13203524942520736,
+    "loss": 0.31679782634218484,
+    "num_samples": 11565,
+    "num_classes": 183,
+    "elapsed_seconds": 7863.764434099197,
+    "status": "ok",
+    "flags": [
+      "--mixup_alpha",
+      "0"
+    ],
+    "description": "Without Mixup",
+    "train_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_mixup/logs/train.log",
+    "test_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_mixup/logs/test.log"
+  },
+  "loss_focal": {
+    "roc_auc": 0.8165342899743241,
+    "pr_auc": 0.12855578425664274,
+    "f1": 0.035063185817772666,
+    "loss": 0.14990261034227478,
+    "num_samples": 11565,
+    "num_classes": 183,
+    "elapsed_seconds": 7809.465190649033,
+    "status": "ok",
+    "flags": [
+      "--loss",
+      "focal"
+    ],
+    "description": "Focal loss instead of ASL",
+    "train_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/loss_focal/logs/train.log",
+    "test_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/loss_focal/logs/test.log"
+  },
+  "loss_bce": {
+    "roc_auc": 0.8207262538309807,
+    "pr_auc": 0.14124753699515907,
+    "f1": 0.056022731796530285,
+    "loss": 0.07325915569963777,
+    "num_samples": 11565,
+    "num_classes": 183,
+    "elapsed_seconds": 11390.996434688568,
+    "status": "ok",
+    "flags": [
+      "--loss",
+      "bce"
+    ],
+    "description": "BCE loss instead of ASL",
+    "train_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/loss_bce/logs/train.log",
+    "test_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/loss_bce/logs/test.log"
+  },
+  "no_multicrop_tta": {
+    "roc_auc": 0.8014521202548692,
+    "pr_auc": 0.12400158516326726,
+    "f1": 0.1251400543359273,
+    "loss": 0.31817039531956387,
+    "num_samples": 11565,
+    "num_classes": 183,
+    "elapsed_seconds": 19.986563682556152,
+    "status": "ok",
+    "flags": [
+      "--eval_crops",
+      "1"
+    ],
+    "description": "Test uses 1 crop instead of 5-crop TTA",
+    "train_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_multicrop_tta/logs/train.log",
+    "test_log": "/disk_data_new1/data1/data_new_1/MTG-Jamendo-dataset-full/models/ablation_my_method/no_multicrop_tta/logs/test.log",
+    "reused_model_from": "full"
+  }
+}

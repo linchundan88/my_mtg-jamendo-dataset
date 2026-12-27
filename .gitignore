@@ -140,3 +140,8 @@ data/splits/*
 !scripts/baseline/tag_list.npy
 !scripts/baseline/tag_list_50.npy
 !scripts/baseline/song_list.npy
+
+# trained models: exclude intermediate artifacts
+trained_models/**/last_model.pth
+trained_models/**/logs/
+trained_models/**/*.npy
