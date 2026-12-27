@@ -24,6 +24,7 @@ Table of contents:
 * [New method, evaluation, and statistical analysis](#new-method-evaluation-and-statistical-analysis)
     + [Improved method (scripts/my_method)](#improved-method-scriptsmy_method)
     + [Training and test commands](#training-and-test-commands)
+    + [Trained model checkpoints](#trained-model-checkpoints)
     + [Performance metrics and 95% confidence intervals](#performance-metrics-and-95-confidence-intervals)
     + [Hypothesis testing](#hypothesis-testing)
     + [ROC curves and ROC-AUC charts](#roc-curves-and-roc-auc-charts)
@@ -56,6 +57,8 @@ dataset utilities and baseline, this extension adds:
   bootstrap tests, paired DeLong tests, and Holm-Bonferroni correction);
 - an ablation study runner in `scripts/my_method/ablation.py` and chart
   generation in `scripts/performance_metrics/my_draw_chart.py`;
+- trained model checkpoints in `trained_models/` for the baseline, the proposed
+  method, and all ablation variants;
 - generated figures and evaluation result files under
   `scripts/performance_metrics/results/charts/`.
 
@@ -323,7 +326,7 @@ Train the improved method on full-length log-mel spectrograms:
 python3 scripts/my_method/main.py \
   --mode TRAIN --subset all --split 0 \
   --audio_path /path/to/full_npy_root \
-  --model_save_path /path/to/models/my_method_all_split0 \
+  --model_save_path trained_models/my_method_all_split0 \
   --epochs 100 --batch_size 32 --num_workers 8
 ```
 
@@ -333,12 +336,32 @@ Evaluate on the test split with 5-crop TTA:
 python3 scripts/my_method/main.py \
   --mode TEST --subset all --split 0 \
   --audio_path /path/to/full_npy_root \
-  --model_save_path /path/to/models/my_method_all_split0 \
+  --model_save_path trained_models/my_method_all_split0 \
   --results_dir /path/to/results_my_method \
   --eval_crops 5 --batch_size 32 --num_workers 8
 ```
 
 Test outputs include `metrics_all_0.json`, `prd.npy`, `song_list.npy`, `roc_auc_all_0.npy`, and `pr_auc_all_0.npy`.
+
+### Trained model checkpoints
+
+Trained checkpoints are stored in the `trained_models/` directory in the
+repository:
+
+- `trained_models/my_method_all_split0/best_model.pth` - best proposed-method
+  checkpoint selected by validation macro ROC-AUC.
+- `trained_models/all_split0/best_model.pth` - baseline checkpoint.
+- `trained_models/ablation_my_method/<variant>/best_model.pth` - best checkpoint
+  for each of the 13 ablation variants (`full`, `no_residual`, `no_se`,
+  `no_gru`, `no_attention_pooling`, `freq_pooling_mean`, `no_random_crop`,
+  `no_specaug`, `no_mixup`, `no_augmentation`, `no_multicrop_tta`, `loss_bce`,
+  and `loss_focal`).
+
+The directories also retain `last_model.pth`, `best_metrics.json`, and the
+ablation summary files. When `--model_save_path` is passed to
+`scripts/my_method/main.py` or `scripts/my_method/ablation.py`, the
+`best_model.pth` file is updated in that directory whenever the validation
+macro ROC-AUC improves.
 
 ### Performance metrics and 95% confidence intervals
 
