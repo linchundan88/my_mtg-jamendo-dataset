@@ -151,3 +151,7 @@ trained_models/**/*.npy
 !trained_models/ablation_my_method/full/results/prd.npy
 !trained_models/ablation_my_method/full/results/roc_auc_all_0.npy
 !trained_models/ablation_my_method/full/results/pr_auc_all_0.npy
+!trained_models/my_method_all_split0/prd.npy
+!trained_models/my_method_all_split0/roc_auc_all_0.npy
+!trained_models/my_method_all_split0/pr_auc_all_0.npy
+!trained_models/my_method_all_split0/song_list.npy
