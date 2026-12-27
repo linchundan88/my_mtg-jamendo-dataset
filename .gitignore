@@ -145,3 +145,9 @@ data/splits/*
 trained_models/**/last_model.pth
 trained_models/**/logs/
 trained_models/**/*.npy
+!scripts/baseline/prd.npy
+!scripts/baseline/roc_auc_all_0.npy
+!scripts/baseline/pr_auc_all_0.npy
+!trained_models/ablation_my_method/full/results/prd.npy
+!trained_models/ablation_my_method/full/results/roc_auc_all_0.npy
+!trained_models/ablation_my_method/full/results/pr_auc_all_0.npy
