@@ -357,8 +357,13 @@ repository:
   `no_specaug`, `no_mixup`, `no_augmentation`, `no_multicrop_tta`, `loss_bce`,
   and `loss_focal`).
 
-The directories also retain `last_model.pth`, `best_metrics.json`, and the
-ablation summary files. When `--model_save_path` is passed to
+The main model directory `trained_models/my_method_all_split0/` also stores the
+test-set prediction matrix and evaluation outputs (`prd.npy`, `song_list.npy`,
+`metrics_all_0.json`, `roc_auc_all_0.npy`, and `pr_auc_all_0.npy`) together
+with the training and test logs (`train_my_method_all.log` and
+`test_my_method_all.log`). The directories also retain `last_model.pth`,
+`best_metrics.json`, and the ablation summary files. When `--model_save_path`
+is passed to
 `scripts/my_method/main.py` or `scripts/my_method/ablation.py`, the
 `best_model.pth` file is updated in that directory whenever the validation
 macro ROC-AUC improves.
