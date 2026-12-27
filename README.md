@@ -91,6 +91,7 @@ Subsets
 
 Splits
 - `splits` folder contains training/validation/testing sets for `autotagging.tsv` and subsets
+Note on file format: in `data/splits/split-*/autotagging*.tsv`, multiple tags in the TAGS section are separated by **tabs** (the number of columns is variable-width), not by ';' — parse accordingly. The evaluation labels are also available in the aligned `*_dict.pickle` files (11,565 test tracks x 183 tags; the rarest tag has 21 positive test tracks).
 
 Note: A few tags are discarded in the splits to guarantee the same list of tags across all splits. For `autotagging.tsv`, this results in **55,525 tracks** annotated by **87 genre tags, 40 instrument tags, and 56 mood/theme tags** available in the splits.
 
