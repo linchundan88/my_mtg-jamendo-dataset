@@ -135,3 +135,8 @@ scripts/baseline/*.out
 scripts/baseline/*.npy
 data/splits/*
 !data/splits/.gitkeep
+
+# small metadata lists referenced by the evaluation pipeline
+!scripts/baseline/tag_list.npy
+!scripts/baseline/tag_list_50.npy
+!scripts/baseline/song_list.npy
