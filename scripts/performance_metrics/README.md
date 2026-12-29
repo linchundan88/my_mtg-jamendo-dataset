@@ -38,7 +38,7 @@ Outputs in `--output-dir`:
 
 Draws test-set macro-average ROC curves and a grouped bar chart of ROC-AUC
 with 95% bootstrap confidence intervals for Overall, Genre, Instrument,
-Mood/Theme, and Top-50 (Dense). Outputs are written to `results/charts/`:
+Mood/Theme, and Top-50 (all test tracks). Outputs are written to `results/charts/`:
 `roc_curves.png`, `roc_auc_bar_chart.png`, and `roc_auc_with_ci.tsv`.
 
 ### `my_statistical_tests.py`

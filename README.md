@@ -432,7 +432,7 @@ The paired bootstrap p-value is bounded below by `1 / (B + 1)` (approximately `0
 `scripts/performance_metrics/my_draw_chart.py` generates:
 
 - test-set macro-average ROC curves for the baseline and proposed method;
-- a grouped bar chart of test-set ROC-AUC for Overall, Genre, Instrument, Mood/Theme, and Top-50 (Dense) with 95% bootstrap confidence intervals;
+- a grouped bar chart of test-set ROC-AUC for Overall, Genre, Instrument, Mood/Theme, and Top-50 (all test tracks) with 95% bootstrap confidence intervals;
 - a summary TSV with the plotted values.
 
 Example:
@@ -509,7 +509,7 @@ Per-tag paired DeLong ROC-AUC tests (Holm-corrected) favor the proposed method o
 ### Generated figures and result files
 
 - `scripts/performance_metrics/results/charts/roc_curves.png` - test-set macro-average ROC curves for the baseline and proposed method.
-- `scripts/performance_metrics/results/charts/roc_auc_bar_chart.png` - ROC-AUC bar chart with 95% bootstrap confidence intervals for Overall, Genre, Instrument, Mood/Theme, and Top-50 (Dense).
+- `scripts/performance_metrics/results/charts/roc_auc_bar_chart.png` - ROC-AUC bar chart with 95% bootstrap confidence intervals for Overall, Genre, Instrument, Mood/Theme, and Top-50 (all test tracks).
 - `scripts/performance_metrics/results/charts/roc_auc_with_ci.tsv` - numeric values plotted in the ROC-AUC bar chart.
 - `scripts/performance_metrics/results/performance_metrics.json` - macro, top-50, and per-tag ROC-AUC / PR-AUC results with 95% CIs.
 - `scripts/performance_metrics/results/statistical_tests.json` - macro and per-tag hypothesis-test results, including the top-50 dense subset.

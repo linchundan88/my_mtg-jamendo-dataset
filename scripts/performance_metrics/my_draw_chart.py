@@ -6,7 +6,7 @@ Outputs (all labels and text in English):
      Macro-average ROC curves on the test set for baseline and my_method.
   2. roc_auc_bar_chart.png
      Grouped bar chart of test-set ROC-AUC (with 95% bootstrap CIs) for:
-     Overall, Genre, Instrument, Mood/Theme, and Top-50 (Dense).
+     Overall, Genre, Instrument, Mood/Theme, and Top-50 (all test tracks).
   3. roc_auc_with_ci.tsv
      The numerical values plotted in the bar chart.
 
@@ -47,7 +47,7 @@ GROUPS = [
     ('Genre', 'genre'),
     ('Instrument', 'instrument'),
     ('Mood/Theme', 'mood/theme'),
-    ('Top-50 (Dense)', 'top50'),
+    ('Top-50 (all test tracks)', 'top50'),
 ]
 
 
@@ -169,7 +169,7 @@ def plot_auc_bar_chart(stats_by_method, out_path, dpi=300):
     ax.set_ylim(0.0, 1.0)
     ax.set_ylabel('ROC-AUC (test set)', fontsize=11)
     ax.set_title(
-        'Test-set ROC-AUC: Overall, Tag Categories, and Top-50 Dense Subset\n'
+        'Test-set ROC-AUC: Overall, Tag Categories, and Top-50 (all test tracks)\n'
         '(with 95% Bootstrap CI)',
         fontsize=12.5, pad=10,
     )
